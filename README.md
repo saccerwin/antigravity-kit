@@ -39,6 +39,73 @@ To keep the `.agent/` folder local (not tracked by Git) while maintaining AI fun
 | **Skills**    | 37    | Domain-specific knowledge modules                                  |
 | **Workflows** | 11    | Slash command procedures                                           |
 
+### Agents
+
+| Agent | Description |
+| ----- | ----------- |
+| `backend-specialist` | Expert backend architect for Node.js, Python, and modern serverless/edge systems |
+| `code-archaeologist` | Expert in legacy code, refactoring, and understanding undocumented systems |
+| `database-architect` | Expert database architect for schema design, query optimization, and migrations |
+| `debugger` | Systematic debugging, root cause analysis, and crash investigation |
+| `devops-engineer` | Deployment, server management, CI/CD, and production operations |
+| `documentation-writer` | Technical documentation specialist (README, API docs, changelog) |
+| `explorer-agent` | Advanced codebase discovery, deep architectural analysis, and proactive research |
+| `frontend-specialist` | Senior Frontend Architect for React/Next.js with performance-first mindset |
+| `game-developer` | Game development across all platforms (PC, Web, Mobile, VR/AR) |
+| `mobile-developer` | Expert in React Native and Flutter mobile development |
+| `orchestrator` | Multi-agent coordination and task orchestration |
+| `penetration-tester` | Offensive security, penetration testing, and red team operations |
+| `performance-optimizer` | Performance optimization, profiling, Core Web Vitals, and bundle optimization |
+| `product-manager` | Product requirements, user stories, and acceptance criteria |
+| `product-owner` | Strategic facilitator bridging business needs and technical execution |
+| `project-planner` | Smart project planning, task breakdown, and dependency graph creation |
+| `qa-automation-engineer` | Test automation infrastructure and E2E testing specialist |
+| `security-auditor` | Security analysis, vulnerability assessment, and compliance |
+| `seo-specialist` | SEO strategy and implementation |
+| `test-engineer` | Testing strategy and test implementation |
+
+### Skills
+
+| Skill | Description |
+| ----- | ----------- |
+| `api-patterns` | API design principles — REST vs GraphQL vs tRPC, response formats, versioning |
+| `app-builder` | Full-stack application building orchestrator from natural language requests |
+| `architecture` | Architectural decision-making framework, trade-off evaluation, ADR documentation |
+| `bash-linux` | Bash/Linux terminal patterns, piping, error handling, scripting |
+| `behavioral-modes` | AI operational modes (brainstorm, implement, debug, review, teach, ship) |
+| `brainstorming` | Socratic questioning protocol for complex requests and unclear requirements |
+| `clean-code` | Pragmatic coding standards — concise, direct, no over-engineering |
+| `code-review-checklist` | Code review guidelines covering quality, security, and best practices |
+| `database-design` | Database design principles, schema design, indexing, ORM selection |
+| `deployment-procedures` | Production deployment workflows, rollback strategies, and verification |
+| `documentation-templates` | Documentation templates and structure guidelines |
+| `frontend-design` | Design thinking for web UI — components, layouts, color schemes, typography |
+| `game-development` | Game development orchestrator for platform-specific routing |
+| `geo-fundamentals` | Generative Engine Optimization for AI search engines |
+| `i18n-localization` | Internationalization and localization patterns, RTL support |
+| `intelligent-routing` | Automatic agent selection and task routing |
+| `lint-and-validate` | Automatic quality control, linting, and static analysis |
+| `mcp-builder` | MCP (Model Context Protocol) server building principles |
+| `mobile-design` | Mobile-first design thinking for iOS and Android apps |
+| `nextjs-react-expert` | React and Next.js performance optimization from Vercel Engineering |
+| `nodejs-best-practices` | Node.js development principles, async patterns, security, architecture |
+| `parallel-agents` | Multi-agent orchestration patterns for independent tasks |
+| `performance-profiling` | Performance measurement, analysis, and optimization techniques |
+| `plan-writing` | Structured task planning with breakdowns, dependencies, verification |
+| `powershell-windows` | PowerShell Windows patterns, operator syntax, error handling |
+| `python-patterns` | Python development principles, framework selection, type hints |
+| `red-team-tactics` | Red team tactics based on MITRE ATT&CK framework |
+| `rust-pro` | Modern Rust 1.75+ with async patterns and advanced type system |
+| `seo-fundamentals` | SEO fundamentals, E-E-A-T, Core Web Vitals, Google algorithm principles |
+| `server-management` | Server management principles, process management, monitoring, scaling |
+| `systematic-debugging` | 4-phase systematic debugging methodology with root cause analysis |
+| `tailwind-patterns` | Tailwind CSS v4 principles, container queries, design token architecture |
+| `tdd-workflow` | Test-Driven Development workflow — RED-GREEN-REFACTOR cycle |
+| `testing-patterns` | Testing patterns — unit, integration, mocking strategies |
+| `vulnerability-scanner` | Advanced vulnerability analysis — OWASP 2025, supply chain security |
+| `web-design-guidelines` | UI code review for Web Interface Guidelines compliance |
+| `webapp-testing` | Web application testing — E2E, Playwright, deep audit strategies |
+
 
 ## Usage
 
@@ -123,8 +190,10 @@ ag-kit init --dry-run      # Preview actions without executing
 
 ## Documentation
 
-- **[Web App Example](https://antigravity-kit.unikorn.vn/docs/guide/examples/brainstorm)** - Step-by-step guide to creating a web application
 - **[Online Docs](https://antigravity-kit.unikorn.vn/docs)** - Browse all documentation online
+- **[Web App Example](https://antigravity-kit.unikorn.vn/docs/guide/examples/brainstorm)** - Step-by-step guide to creating a web application
+- **[Agent Flow Architecture](AGENT_FLOW.md)** - Comprehensive AI agent workflow documentation
+- **[Architecture Guide](.agent/ARCHITECTURE.md)** - System architecture and component overview
 
 ## Buy me coffee
 
